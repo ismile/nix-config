@@ -14,7 +14,7 @@
   # Ganti ke kvm-amd kalau CPU AMD
   boot.kernelModules = [ "kvm-intel" ];
 
-  users.users.sunny.extraGroups = lib.mkAfter [
+  users.users.suny.extraGroups = lib.mkAfter [
     "kvm"
     "adbusers"
   ];
